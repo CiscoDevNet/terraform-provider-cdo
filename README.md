@@ -1,5 +1,9 @@
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/8023/badge)](https://www.bestpractices.dev/projects/8023)
 
+# DEPRECATION NOTICE
+This provider has been deprecated and will no longer be updated. The new provider [https://github.com/CiscoDevNet/terraform-provider-sccfm](https://github.com/CiscoDevNet/terraform-provider-sccfm) is now the official, actively maintained version.
+
+
 # CDO Terraform Provider
 
 This repo provides a terraform provider to provision resources on the Cisco CDO platform.
